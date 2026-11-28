@@ -13,7 +13,7 @@ Registros de CTFs e desafios da Hacking Club. Cada arquivo descreve o caminho qu
 
 ## Ambiente usado
 
-Os testes são conduzidos com **Codex no Windows**, conectado por **SSH** ao Kali para usar o **`kali-server-mcp`**. O Kali estabelece a VPN com a plataforma. Os comandos mostrados nos writeups são executados no Kali ou, após acesso inicial, na própria máquina do desafio. Essa infraestrutura é o ambiente do testador; não faz parte da exploração do alvo.
+Os testes são conduzidos a partir do **Windows** com **Codex**, **Claude Code** e **Hermes**, conectados por **SSH** ao Kali para usar o **`kali-server-mcp`**. O Kali estabelece a VPN com a plataforma. Os comandos mostrados nos writeups são executados no Kali ou, após acesso inicial, na própria máquina do desafio. Essa infraestrutura é o ambiente do testador; não faz parte da exploração do alvo.
 
 ## Convenção dos arquivos
 
